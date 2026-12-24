@@ -1,0 +1,36 @@
+version: 1
+repository: bradgeigermanager-sketch/3-Personality-Archetypes
+title: The Four Faces of Strategic Disorganization
+description: A fictional character-archetype framework comparing detective, fraudster, survivor and protégé patterns through structured scenario tables and reusable generation prompts.
+welcome: This portal is a reading and comparison interface for the repository's existing fictional analytical materials. It preserves source wording and distinguishes the CSV datasets from the reusable generation prompt.
+start_here:
+  - README.md
+  - suspicious_personality_archetypes_descriptions.csv
+  - suspicious_personality_archetypes.csv
+  - 4_suspicious_personality_archetypes.csv
+  - prompt.txt
+sections:
+  - id: overview
+    title: Project overview
+    include: [README.md]
+  - id: archetype-definitions
+    title: Archetype descriptions
+    include: [suspicious_personality_archetypes_descriptions.csv]
+  - id: scenario-comparisons
+    title: Scenario comparison tables
+    include: [suspicious_personality_archetypes.csv, 4_suspicious_personality_archetypes.csv]
+  - id: generation-prompt
+    title: Reusable generation prompt
+    include: [prompt.txt]
+overrides:
+  README.md: {category: overview, tags: [start-here]}
+  suspicious_personality_archetypes_descriptions.csv: {category: archetype-definitions, tags: [characters, descriptions]}
+  suspicious_personality_archetypes.csv: {category: comparison-dataset, tags: [scenarios, three-archetype-table]}
+  4_suspicious_personality_archetypes.csv: {category: comparison-dataset, tags: [scenarios, four-archetype-table]}
+  prompt.txt: {category: generation-prompt, tags: [prompt, reusable-template]}
+exclude:
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
